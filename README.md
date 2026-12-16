@@ -16,7 +16,6 @@ A collection of backend and AI-focused assignments completed as part of the **Fl
 | `week6-AI-API/` | An LLM-backed support-message triage API that returns a validated category, urgency, confidence score, and reason. | Python, FastAPI, OpenAI-compatible API, Pydantic, pytest |
 | `week7-AI-Decision-Flow/` | A visual editor and executor for workflows made of AI-powered YES/NO decision nodes. | Python, Flask, Dash, Cytoscape, Inngest, OpenAI-compatible API, pytest |
 
-The repository contains folders for Weeks 1, 3, 4, 5, 6, and 7. There is no Week 2 folder in the current repository.
 
 ---
 
